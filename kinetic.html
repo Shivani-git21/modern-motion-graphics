@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kinetic Typography Animation Demo">
+    <title>Kinetic Typography | Motion Graphics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="kinetic.css">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="kinetic-container" id="kineticContainer">
+
+        <!-- Animated Background -->
+        <div class="bg-layer">
+            <div class="bg-gradient"></div>
+            <div class="bg-glow glow-1"></div>
+            <div class="bg-glow glow-2"></div>
+            <div class="bg-glow glow-3"></div>
+            <div class="bg-noise"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content-wrapper">
+
+            <!-- Text Input Section -->
+            <div class="input-section" id="inputSection">
+                <label class="input-label">Enter your text</label>
+                <input type="text" class="text-input" id="textInput" value="MOTION" maxlength="12"
+                    placeholder="Type here...">
+
+                <div class="style-options">
+                    <label class="option-label">Animation Style</label>
+                    <div class="style-buttons">
+                        <button class="style-btn active" data-style="bounce">Bounce</button>
+                        <button class="style-btn" data-style="wave">Wave</button>
+                        <button class="style-btn" data-style="rotate">Rotate</button>
+                        <button class="style-btn" data-style="glitch">Glitch</button>
+                    </div>
+                </div>
+
+                <button class="animate-btn" id="animateBtn">
+                    <span class="btn-text">ANIMATE</span>
+                    <span class="btn-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3" />
+                        </svg>
+                    </span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+
+            <!-- Animation Stage -->
+            <div class="animation-stage" id="animationStage">
+                <div class="stage-text" id="stageText">
+                    <!-- Letters will be inserted here -->
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls" id="controls">
+                <button class="control-btn" id="resetBtn" title="Reset">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                        <path d="M3 3v5h5" />
+                    </svg>
+                </button>
+                <button class="control-btn" id="pauseBtn" title="Pause/Play">
+                    <svg class="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <rect x="6" y="4" width="4" height="16" />
+                        <rect x="14" y="4" width="4" height="16" />
+                    </svg>
+                    <svg class="icon-play hidden" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <polygon points="5 3 19 12 5 21 5 3" />
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Back Link -->
+        <a href="index.html" class="back-link" id="backLink">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7" />
+            </svg>
+            <span>Back to Home</span>
+        </a>
+
+    </div>
+
+    <script src="kinetic.js"></script>
+</body>
+
+</html>

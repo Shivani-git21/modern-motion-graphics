@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cinematic Motion Graphics Experience">
+    <title>Motion Graphics | Interactive Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="main-container" id="mainContainer">
+
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero section-active" id="hero">
+            <div class="bg-gr
+            adient-layer"></div>
+            <div class="bg-noise-layer"></div>
+            <div class="neon-orb neon-orb-1"></div>
+            <div class="neon-orb neon-orb-2"></div>
+            <div class="neon-orb neon-orb-3"></div>
+            <div class="shapes-layer" id="shapesLayer"></div>
+            <div class="particles-layer" id="particlesLayer"></div>
+            <div class="scanlines"></div>
+
+            <div class="hero-content">
+                <div class="glass-card" id="glassCard">
+                    <div class="kinetic-text">
+                        <h1 class="headline">
+                            <span class="word word-1"><span class="char">M</span><span class="char">O</span><span
+                                    class="char">T</span><span class="char">I</span><span class="char">O</span><span
+                                    class="char">N</span></span>
+                            <span class="word word-2"><span class="char">G</span><span class="char">R</span><span
+                                    class="char">A</span><span class="char">P</span><span class="char">H</span><span
+                                    class="char">I</span><span class="char">C</span><span class="char">S</span></span>
+                        </h1>
+                    </div>
+                    <div class="divider-line"><span class="line-glow"></span></div>
+                    <p class="subtext"><span class="subtext-word">Cinematic</span><span
+                            class="subtext-word">Visual</span><span class="subtext-word">Experience</span></p>
+                    <p class="description">Immerse yourself in dynamic motion and stunning animations.</p>
+                    <button class="cta-btn" id="ctaBtn">
+                        <span class="btn-text">Explore</span>
+                        <span class="btn-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></span>
+                        <span class="btn-glow"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="corner-decor corner-tl"></div>
+            <div class="corner-decor corner-tr"></div>
+            <div class="corner-decor corner-bl"></div>
+            <div class="corner-decor corner-br"></div>
+        </section>
+
+        <!-- ==================== EXPLORE SECTION ==================== -->
+        <section class="explore-section" id="exploreSection">
+            <div class="bg-gradient-layer explore-bg"></div>
+            <div class="bg-noise-layer"></div>
+            <div class="neon-orb explore-orb-1"></div>
+            <div class="neon-orb explore-orb-2"></div>
+            <div class="shapes-layer" id="exploreShapesLayer"></div>
+            <div class="scanlines"></div>
+
+            <div class="explore-content">
+                <button class="back-btn" id="backBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7" />
+                    </svg><span>Back</span></button>
+
+                <div class="explore-header">
+                    <h2 class="explore-title"><span class="explore-word"><span class="explore-char">E</span><span
+                                class="explore-char">X</span><span class="explore-char">P</span><span
+                                class="explore-char">L</span><span class="explore-char">O</span><span
+                                class="explore-char">R</span><span class="explore-char">E</span></span></h2>
+                    <p class="explore-subtitle">Discover the art of motion</p>
+                </div>
+
+                <div class="cards-grid" id="cardsGrid">
+                    <article class="feature-card" data-section="kinetic">
+                        <div class="card-glow"></div>
+                        <div class="card-icon"><svg viewBox="0 0 48 48" fill="none">
+                                <path d="M8 12h32M8 24h24M8 36h28" stroke="url(#g1)" stroke-width="3"
+                                    stroke-linecap="round" />
+                                <defs>
+                                    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#a855f7" />
+                                        <stop offset="100%" stop-color="#3b82f6" />
+                                    </linearGradient>
+                                </defs>
+                            </svg></div>
+                        <h3 class="card-title">Kinetic Typography</h3>
+                        <p class="card-desc">Dynamic text animations that bring words to life.</p>
+                        <div class="card-tag">Animation</div>
+                    </article>
+                    <article class="feature-card" data-section="particles">
+                        <div class="card-glow"></div>
+                        <div class="card-icon"><svg viewBox="0 0 48 48" fill="none">
+                                <circle cx="12" cy="12" r="4" fill="#06b6d4" />
+                                <circle cx="36" cy="16" r="3" fill="#a855f7" />
+                                <circle cx="24" cy="32" r="5" fill="#ec4899" />
+                                <circle cx="40" cy="36" r="2" fill="#3b82f6" />
+                                <circle cx="8" cy="28" r="3" fill="#10b981" />
+                            </svg></div>
+                        <h3 class="card-title">Particle Systems</h3>
+                        <p class="card-desc">Interactive particles with depth and movement.</p>
+                        <div class="card-tag">Effects</div>
+                    </article>
+                    <article class="feature-card" data-section="transforms">
+                        <div class="card-glow"></div>
+                        <div class="card-icon"><svg viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4L44 16v16L24 44 4 32V16L24 4z" stroke="url(#g2)" stroke-width="2" />
+                                <defs>
+                                    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#ec4899" />
+                                        <stop offset="100%" stop-color="#f97316" />
+                                    </linearGradient>
+                                </defs>
+                            </svg></div>
+                        <h3 class="card-title">3D Transforms</h3>
+                        <p class="card-desc">Perspective-bending 3D effects and depth.</p>
+                        <div class="card-tag">3D</div>
+                    </article>
+                    <article class="feature-card" data-section="transitions">
+                        <div class="card-glow"></div>
+                        <div class="card-icon"><svg viewBox="0 0 48 48" fill="none">
+                                <path d="M4 24c8-16 32-16 40 0" stroke="#10b981" stroke-width="3"
+                                    stroke-linecap="round" />
+                                <path d="M4 24c8 16 32 16 40 0" stroke="#06b6d4" stroke-width="3"
+                                    stroke-linecap="round" />
+                                <circle cx="24" cy="24" r="4" fill="#a855f7" />
+                            </svg></div>
+                        <h3 class="card-title">Smooth Transitions</h3>
+                        <p class="card-desc">Seamless scene changes with easing curves.</p>
+                        <div class="card-tag">UX</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== KINETIC TYPOGRAPHY SECTION ==================== -->
+        <section class="inner-section" id="kineticSection">
+            <div class="bg-gradient-layer"></div>
+            <div class="bg-noise-layer"></div>
+            <div class="neon-orb inner-orb-1"></div>
+            <div class="neon-orb inner-orb-2"></div>
+
+            <button class="section-back-btn" data-back="explore"><svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg><span>Back to Explore</span></button>
+
+            <div class="inner-content">
+                <h2 class="inner-title">Kinetic Typography</h2>
+                <p class="inner-desc">Watch letters dance with rhythm and motion</p>
+
+                <div class="demo-stage" id="kineticStage">
+                    <div class="kinetic-demo-text" id="kineticDemoText"></div>
+                </div>
+
+                <div class="demo-controls">
+                    <button class="demo-btn" id="kineticPlayBtn"><svg width="20" height="20" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3" />
+                        </svg>Animate</button>
+                    <button class="demo-btn secondary" id="openExploreMode"><svg width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="M21 21l-4.35-4.35" />
+                        </svg>Explore Mode</button>
+                </div>
+
+                <div class="style-switcher">
+                    <button class="style-btn active" data-kinetic-style="bounce">Bounce</button>
+                    <button class="style-btn" data-kinetic-style="wave">Wave</button>
+                    <button class="style-btn" data-kinetic-style="rotate">Spin</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== KINETIC EXPLORE MODE ==================== -->
+        <section class="inner-section explore-mode-section" id="kineticExploreSection">
+            <div class="bg-gradient-layer"></div>
+            <div class="bg-noise-layer"></div>
+            <div class="neon-orb inner-orb-1"></div>
+            <div class="neon-orb inner-orb-2"></div>
+
+            <button class="section-back-btn" data-back="kinetic"><svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg><span>Back to Kinetic</span></button>
+
+            <div class="explore-mode-layout">
+                <!-- Preview Area -->
+                <div class="explore-preview">
+                    <div class="preview-stage" id="explorePreviewStage">
+                        <div class="explore-preview-text" id="explorePreviewText"></div>
+                    </div>
+                </div>
+
+                <!-- Controls Panel -->
+                <div class="explore-controls-panel">
+                    <h3 class="panel-title">Explore Mode</h3>
+
+                    <!-- Text Input -->
+                    <div class="control-group">
+                        <label class="control-label">Custom Text</label>
+                        <input type="text" class="text-input" id="exploreTextInput" value="MOTION" maxlength="12"
+                            placeholder="Type here...">
+                    </div>
+
+                    <!-- Animation Type -->
+                    <div class="control-group">
+                        <label class="control-label">Animation Type</label>
+                        <div class="button-group" id="animTypeGroup">
+                            <button class="ctrl-btn active" data-anim="bounce">Bounce</button>
+                            <button class="ctrl-btn" data-anim="wave">Wave</button>
+                            <button class="ctrl-btn" data-anim="spin">Spin</button>
+                            <button class="ctrl-btn" data-anim="slide">Slide</button>
+                            <button class="ctrl-btn" data-anim="pulse">Pulse</button>
+                            <button class="ctrl-btn" data-anim="rotate3d">Rotate 3D</button>
+                        </div>
+                    </div>
+
+                    <!-- Speed Control -->
+                    <div class="control-group">
+                        <label class="control-label">Speed <span class="value-display"
+                                id="speedValue">Medium</span></label>
+                        <input type="range" class="slider" id="speedSlider" min="1" max="3" value="2" step="1">
+                        <div class="slider-labels"><span>Slow</span><span>Medium</span><span>Fast</span></div>
+                    </div>
+
+                    <!-- Intensity Control -->
+                    <div class="control-group">
+                        <label class="control-label">Intensity <span class="value-display"
+                                id="intensityValue">Medium</span></label>
+                        <input type="range" class="slider" id="intensitySlider" min="1" max="3" value="2" step="1">
+                        <div class="slider-labels"><span>Low</span><span>Medium</span><span>High</span></div>
+                    </div>
+
+                    <!-- Direction Control -->
+                    <div class="control-group">
+                        <label class="control-label">Direction</label>
+                        <div class="direction-grid" id="directionGrid">
+                            <button class="dir-btn" data-dir="up" title="Up"><svg width="16" height="16"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 19V5M5 12l7-7 7 7" />
+                                </svg></button>
+                            <button class="dir-btn active" data-dir="down" title="Down"><svg width="16" height="16"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                                </svg></button>
+                            <button class="dir-btn" data-dir="left" title="Left"><svg width="16" height="16"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M19 12H5M12 5l-7 7 7 7" />
+                                </svg></button>
+                            <button class="dir-btn" data-dir="right" title="Right"><svg width="16" height="16"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg></button>
+                        </div>
+                    </div>
+
+                    <!-- Letter Spacing -->
+                    <div class="control-group">
+                        <label class="control-label">Letter Spacing <span class="value-display"
+                                id="spacingValue">0px</span></label>
+                        <input type="range" class="slider" id="spacingSlider" min="0" max="30" value="0" step="5">
+                    </div>
+
+                    <!-- Loop Toggle -->
+                    <div class="control-group">
+                        <label class="control-label">Loop Animation</label>
+                        <div class="toggle-group">
+                            <button class="toggle-btn active" id="loopOn" data-loop="on">On</button>
+                            <button class="toggle-btn" id="loopOff" data-loop="off">Off</button>
+                        </div>
+                    </div>
+
+                    <!-- Play Button -->
+                    <button class="demo-btn full-width" id="explorePlayBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3" />
+                        </svg>
+                        Play Animation
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PARTICLES SECTION ==================== -->
+        <section class="inner-section" id="particlesSection">
+            <div class="bg-gradient-layer"></div>
+            <div class="bg-noise-layer"></div>
+            <button class="section-back-btn" data-back="explore"><svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg><span>Back to Explore</span></button>
+            <div class="inner-content full-stage">
+                <h2 class="inner-title floating-title">Particle Systems</h2>
+                <p class="inner-desc floating-desc">Move your mouse to interact with particles</p>
+                <div class="particles-stage" id="particlesStage"></div>
+            </div>
+        </section>
+
+        <!-- ==================== 3D TRANSFORMS SECTION ==================== -->
+        <section class="inner-section" id="transformsSection">
+            <div class="bg-gradient-layer"></div>
+            <div class="bg-noise-layer"></div>
+            <div class="neon-orb inner-orb-1"></div>
+            <button class="section-back-btn" data-back="explore"><svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg><span>Back to Explore</span></button>
+            <div class="inner-content">
+                <h2 class="inner-title">3D Transforms</h2>
+                <p class="inner-desc">Hover over the cards to see 3D effects</p>
+                <div class="transforms-stage" id="transformsStage">
+                    <div class="cube-container">
+                        <div class="cube" id="demoCube">
+                            <div class="cube-face front">FRONT</div>
+                            <div class="cube-face back">BACK</div>
+                            <div class="cube-face right">RIGHT</div>
+                            <div class="cube-face left">LEFT</div>
+                            <div class="cube-face top">TOP</div>
+                            <div class="cube-face bottom">BOTTOM</div>
+                        </div>
+                    </div>
+                    <div class="cards-3d-row">
+                        <div class="card-3d">
+                            <div class="card-3d-inner">
+                                <div class="card-3d-front">Rotate X</div>
+                                <div class="card-3d-back">CSS 3D</div>
+                            </div>
+                        </div>
+                        <div class="card-3d">
+                            <div class="card-3d-inner">
+                                <div class="card-3d-front">Rotate Y</div>
+                                <div class="card-3d-back">Transform</div>
+                            </div>
+                        </div>
+                        <div class="card-3d">
+                            <div class="card-3d-inner">
+                                <div class="card-3d-front">Rotate Z</div>
+                                <div class="card-3d-back">Magic</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TRANSITIONS SECTION ==================== -->
+        <section class="inner-section" id="transitionsSection">
+            <div class="bg-gradient-layer"></div>
+            <div class="bg-noise-layer"></div>
+            <div class="neon-orb inner-orb-2"></div>
+            <button class="section-back-btn" data-back="explore"><svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg><span>Back to Explore</span></button>
+            <div class="inner-content">
+                <h2 class="inner-title">Smooth Transitions</h2>
+                <p class="inner-desc">Compare different easing curves</p>
+                <div class="transitions-stage" id="transitionsStage">
+                    <div class="easing-demo">
+                        <div class="easing-row"><span class="easing-label">Linear</span>
+                            <div class="easing-track">
+                                <div class="easing-ball" data-easing="linear"></div>
+                            </div>
+                        </div>
+                        <div class="easing-row"><span class="easing-label">Ease Out</span>
+                            <div class="easing-track">
+                                <div class="easing-ball" data-easing="ease-out"></div>
+                            </div>
+                        </div>
+                        <div class="easing-row"><span class="easing-label">Ease In-Out</span>
+                            <div class="easing-track">
+                                <div class="easing-ball" data-easing="ease-in-out"></div>
+                            </div>
+                        </div>
+                        <div class="easing-row"><span class="easing-label">Bounce</span>
+                            <div class="easing-track">
+                                <div class="easing-ball" data-easing="bounce"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="demo-btn" id="easingPlayBtn"><svg width="20" height="20" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3" />
+                        </svg>Play Transitions</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cursor follower -->
+        <div class="cursor-follower" id="cursorFollower"></div>
+    </main>
+
+    <!-- Transition overlay -->
+    <div class="transition-overlay" id="transitionOverlay">
+        <div class="transition-wipe"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
